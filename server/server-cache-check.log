@@ -1,0 +1,5 @@
+Server listening on http://localhost:3001
+GET /api/hot/weibo
+GET /api/hot/weibo
+[cache hit] hot:weibo
+GET /api/hot/weibo
