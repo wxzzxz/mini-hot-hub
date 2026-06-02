@@ -1,6 +1,0 @@
-Server listening on http://localhost:3001
-GET /api/hot/weibo
-GET /api/hot/zhihu
-GET /api/hot/bilibili
-GET /api/hot
-GET /api/hot/douyin
